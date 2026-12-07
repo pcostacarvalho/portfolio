@@ -1,1 +1,1 @@
-# portfolio
+Pamela Costa Carvalho's personal portfolio, a single self-contained HTML file (inline CSS, JS and images). The content is placeholder and the sage and navy palette is provisional. It's intended for GitHub Pages: open index.html in a browser to preview it.
