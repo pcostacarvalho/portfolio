@@ -659,7 +659,15 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--peach);outline-offs
     current=h;
     closeMenu();
   }
-  window.addEventListener('hashchange',function(){ route(true); });
+  var __prevHash=location.hash;
+  window.addEventListener('hashchange',function(){
+    document.querySelectorAll('video').forEach(function(v){ if(!v.paused) v.pause(); });
+    if(__prevHash==='#off-the-clock' && location.hash!=='#off-the-clock'){
+      document.querySelectorAll('iframe[src*="mixcloud.com"]').forEach(function(f){ var s=f.src; f.src='about:blank'; f.src=s; });
+    }
+    __prevHash=location.hash;
+    route(true);
+  });
 
   // "Back to top" keeps the current page hash (no extra history entry)
   document.querySelectorAll('[data-top]').forEach(function(a){
