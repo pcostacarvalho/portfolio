@@ -1,1 +1,5 @@
-Pamela Costa Carvalho's personal portfolio, a single self-contained HTML file (inline CSS, JS and images). The content is placeholder and the sage and navy palette is provisional. It's intended for GitHub Pages: open index.html in a browser to preview it.
+# Pamela Costa Carvalho · Portfolio
+
+**Live site:** [pcostacarvalho.github.io/portfolio](https://pcostacarvalho.github.io/portfolio/)
+
+Personal portfolio of Pamela Costa Carvalho, a postdoctoral researcher in computational materials science and machine learning at Uppsala University. The site is a single self-contained HTML file (inline CSS, JS and images), published with GitHub Pages.
